@@ -1,8 +1,7 @@
 # Hey, I'm Long 👋
 
 CS student at Da Nang University of Science and Technology.
-I like teaching small things to see better, and building backends that don't fall over.
-Vim, Arch, black cats, and way too much anime. 🐈‍⬛
+I like teaching small things to see better, and building backends that don't fall over. 🐈‍⬛
 
 ## Things I've built
 
