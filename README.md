@@ -24,3 +24,5 @@ Vim, Arch, black cats, and way too much anime. 🐈‍⬛
 ![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white)
 ![Neovim](https://img.shields.io/badge/Neovim-57A143?logo=neovim&logoColor=white)
 ![Arch](https://img.shields.io/badge/Arch-1793D1?logo=archlinux&logoColor=white)
+
+![Metrics](./github-metrics.svg)
