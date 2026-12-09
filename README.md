@@ -24,4 +24,4 @@ I work on computer vision research and full-stack projects. Vim, Arch, black cat
 ![Neovim](https://img.shields.io/badge/Neovim-57A143?logo=neovim&logoColor=white)
 ![Arch](https://img.shields.io/badge/Arch-1793D1?logo=archlinux&logoColor=white)
 
-![Metrics](./github-metrics.svg)
+![Metrics](./github-metrics.svg?v=2)
