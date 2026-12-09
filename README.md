@@ -8,7 +8,7 @@ I work on computer vision research and full-stack projects. Vim, Arch, black cat
 | Project | What it is |
 | --- | --- |
 | [**TinyPerson / GauCon**](https://github.com/longqt321/TinyPerson) | NMS-free tiny person detection head (YOLO26n-P2). +2.95 AP50 on TinyPerson. |
-| [**Rendez**](https://github.com/longqt321/Rendez-PBL6) | Hybrid semantic search and group venue discovery for Da Nang. Hono + Bun, React, PostgreSQL 17 with `pgvector`, 421 backend tests. |
+| [**Rendez**](https://github.com/longqt321/Rendez-PBL6) | Hybrid semantic search and group venue discovery. Hono, React, PostgreSQL + `pgvector`. |
 | [**EasyDUT**](https://github.com/longqt321/EasyDUT) ([demo](https://easy-dut.vercel.app)) | Browser-only DUT student toolkit: timetable parser, GPA calculator. Next.js 16. |
 | [**skill-distiller**](https://github.com/longqt321/skill-distiller) | Distills finished workflows into validated, cross-agent `SKILL.md` files. |
 
