@@ -1,16 +1,16 @@
 # Hey, I'm Long 👋
 
 CS student at Da Nang University of Science and Technology.
-I like teaching small things to see better, and building backends that don't fall over. 🐈‍⬛
+I work on computer vision research and full-stack projects. Vim, Arch, black cats, anime. 🐈‍⬛
 
 ## Things I've built
 
 | Project | What it is |
 | --- | --- |
-| [**TinyPerson / GauCon**](https://github.com/longqt321/TinyPerson) | NMS-free Local Gaussian Consensus head on YOLO26n-P2 for tiny person detection. +2.95 AP50 on TinyPerson for +714 params. |
+| [**TinyPerson / GauCon**](https://github.com/longqt321/TinyPerson) | NMS-free tiny person detection head (YOLO26n-P2). +2.95 AP50 on TinyPerson. |
 | [**Rendez**](https://github.com/longqt321/Rendez-PBL6) | Hybrid semantic search and group venue discovery for Da Nang. Hono + Bun, React, PostgreSQL 17 with `pgvector`, 421 backend tests. |
-| [**EasyDUT**](https://github.com/longqt321/EasyDUT) ([demo](https://easy-dut.vercel.app)) | Browser-only toolkit for DUT students: timetable parser with clash detection, GPA calculator with target forecasting. Next.js 16, offline OCR via ONNX. |
-| [**skill-distiller**](https://github.com/longqt321/skill-distiller) | A meta-skill that distills finished workflows into validated, cross-agent `SKILL.md` files. |
+| [**EasyDUT**](https://github.com/longqt321/EasyDUT) ([demo](https://easy-dut.vercel.app)) | Browser-only DUT student toolkit: timetable parser, GPA calculator. Next.js 16. |
+| [**skill-distiller**](https://github.com/longqt321/skill-distiller) | Distills finished workflows into validated, cross-agent `SKILL.md` files. |
 
 ## Toolbox
 
